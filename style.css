@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 200vh;
+  background: gray;
+  display: flex;
+  align-items: front;
+  flex-direction: column;
+}
+
+.top {
+  background: blue;
+  padding: 4px;
+  width: 100%;
+  height: 4vh;
+}
+
+.top a {
+  text-decoration: none;
+  color: white;
+  padding: 4px 8px;
+}
+
+.el {
+  font-size: 8px;
+}
