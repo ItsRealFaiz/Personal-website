@@ -11,12 +11,18 @@ body {
   justify-content: flex-start;
   flex-direction: column;
   font-family: 'inter',sans-serif;
+  font-size: 13px;
+}
+
+p {
+    font-size: 13px;
 }
 
 .top {
   background: rgb(0, 16, 91);
   padding: 4px;
   width: 100%;
+  font-size: 16px;
 }
 
 .top a {
@@ -26,10 +32,15 @@ body {
 }
 
 .Social img {
-  width: 50px;
+  width: 35px;
   object-fit: cover;
 }
 
-.el {
-  font-size: 8px;
+.social a {
+    padding: 10px;
+    transition: 0.5s;
+}
+
+.social a:hover {
+    background: red;
 }
