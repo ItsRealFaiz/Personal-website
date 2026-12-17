@@ -5,7 +5,7 @@
 
 body {
   min-height: 200vh;
-  background: rgb(252, 249, 236);
+  background: #EEEEEE;
   display: flex;
   align-items: center;
   justify-content: flex-start;
@@ -19,7 +19,7 @@ p {
 }
 
 .top {
-  background: rgb(0, 16, 91);
+  background: #071B2B;
   padding: 4px;
   width: 100%;
   font-size: 16px;
