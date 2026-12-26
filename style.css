@@ -12,17 +12,26 @@ body {
   flex-direction: column;
   font-family: 'inter',sans-serif;
   font-size: 13px;
+  animation-name: naik;
+  animation-duration: 1s;
+}
+
+main {
+  align-items: center;
+  justify-content: flex-start;
 }
 
 p {
     font-size: 13px;
 }
 
-.top {
+header {
   background: #071B2B;
   padding: 4px;
   width: 100%;
   font-size: 16px;
+  position: sticky;
+  top: 0;
 }
 
 .top a {
@@ -37,10 +46,18 @@ p {
 }
 
 .social a {
-    padding: 10px;
-    transition: 0.5s;
+  padding: 10px;
+  transition: 0.5s;
 }
 
 .social a:hover {
-    background: red;
+  background: red;
+}
+
+@keyframes naik {
+  from {transform: translateY(30px)}
+}
+
+@keyframes membesar {
+  from {transform: translatex(30px)}
 }
