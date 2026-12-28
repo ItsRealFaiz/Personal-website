@@ -12,8 +12,6 @@ body {
   flex-direction: column;
   font-family: 'inter',sans-serif;
   font-size: 13px;
-  animation-name: naik;
-  animation-duration: 1s;
 }
 
 main {
@@ -32,6 +30,11 @@ header {
   font-size: 16px;
   position: sticky;
   top: 0;
+}
+
+.el {
+    animation-name: naik-awal;
+    animation-duration: 0.8s;
 }
 
 .top a {
@@ -54,8 +57,8 @@ header {
   background: red;
 }
 
-@keyframes naik {
-  from {transform: translateY(30px)}
+@keyframes naik-awal {
+  from {transform: translateY(30px); opacity: 0;}
 }
 
 @keyframes membesar {
